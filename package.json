@@ -1,0 +1,15 @@
+{
+  "name": "my-ssr",
+  "module": "src/index.ts",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  },
+  "type": "module",
+  "dependencies": {
+    "bun-plugin-tailwind": "^0.1.2",
+    "daisyui": "^5.5.19",
+    "tailwindcss": "^4.3.0"
+  }
+}

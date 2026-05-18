@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes:
+    velvet --default,
+    velvet_dark --prefersdark;
+}
+
+@plugin "daisyui/theme" {
+  name: "velvet_dark";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-base-100: oklch(20% 0.057 190.38);
+  --color-base-200: oklch(30% 0.057 190.38);
+  --color-base-300: oklch(40% 0.057 190.38);
+  --color-base-content: oklch(100% 0.057 190.38);
+  --color-primary: oklch(0.6592 0.1946 37.62);
+  --color-primary-content: oklch(0% 0 0);
+  --color-secondary: oklch(0.3874 0.051 191.46);
+  --color-secondary-content: oklch(100% 0.027 168.327);
+  --color-accent: oklch(0.7866 0.0849 80.36);
+  --color-accent-content: oklch(14.125% 0.023 185.713);
+  --color-neutral: oklch(30% 0 0);
+  --color-neutral-content: oklch(100% 0.007 171.364);
+  --color-info: oklch(0.6517 0.1874 257.41);
+  --color-info-content: oklch(0% 0 0);
+  --color-success: oklch(64.8% 0.15 160);
+  --color-success-content: oklch(0% 0 0);
+  --color-warning: oklch(84.71% 0.199 83.87);
+  --color-warning-content: oklch(0% 0 0);
+  --color-error: oklch(71.76% 0.221 22.18);
+  --color-error-content: oklch(0% 0 0);
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 2px;
+  --depth: 1;
+  --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "velvet";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: oklch(70% 0.057 190.38);
+  --color-base-200: oklch(80% 0.057 190.38);
+  --color-base-300: oklch(90% 0.057 190.38);
+  --color-base-content: oklch(21% 0.006 285.885);
+  --color-primary: oklch(0.6592 0.1946 37.62);
+  --color-primary-content: oklch(0% 0.092 26.042);
+  --color-secondary: oklch(0.3874 0.051 191.46);
+  --color-secondary-content: oklch(100% 0 0);
+  --color-accent: oklch(0.7866 0.0849 80.36);
+  --color-accent-content: oklch(0% 0 0);
+  --color-neutral: oklch(30% 0 0);
+  --color-neutral-content: oklch(100% 0 0);
+  --color-info: oklch(0.6517 0.1874 257.41);
+  --color-info-content: oklch(97% 0.013 236.62);
+  --color-success: oklch(42.2% 0.37 160);
+  --color-success-content: oklch(100% 0.031 120.757);
+  --color-warning: oklch(84.71% 0.199 83.87);
+  --color-warning-content: oklch(0% 0.026 102.212);
+  --color-error: oklch(71.76% 0.221 22.18);
+  --color-error-content: oklch(0% 0.014 343.198);
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 2px;
+  --depth: 1;
+  --noise: 0;
+}
+
+@custom-variant is-drawer-toggle-checked {
+  &:where(.drawer-toggle:checked ~ * *) {
+    @slot;
+  }
+}
+
+@utility preset-* {
+  background-color: --value(--color-*);
+  color: --value(--color-* -content);
+}
+
+@utility preset-base-* {
+  background-color: --value(--color-base-*);
+  color: var(--color-base-content);
+}
